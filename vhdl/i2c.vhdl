@@ -59,7 +59,7 @@ BEGIN
                 END IF;
             END IF;
         END IF;
-    END PROCESS;
+    END PROCESS aux_clock;
 
 
 END fsm;
